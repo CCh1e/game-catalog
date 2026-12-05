@@ -5,26 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Особистий каталог відеоігор Євгенія Реки: жанри, роки виходу, наіграні години та статус проходження.">
   <meta name="author" content="Євгеній Река">
-  <title>Ігротека Євгенія — каталог відеоігор</title>
+  <title>Каталог відеоігор — Ігротека Євгенія</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
   <!-- <link rel="stylesheet" href="css/style.css"> -->
 </head>
 <body>
   <header id="site-header" class="site-header">
-    <h1>Ігротека Євгенія</h1>
-    <p>Студент, який пише код удень і грає у шутери та соулслайки ввечері. Тут зібрано ігри, у які я граю або хочу пройти.</p>
+    <p class="site-logo"><a href="index.html">Ігротека Євгенія</a></p>
 
-    <form id="site-search" class="site-search" role="search" action="#catalog">
+    <form id="site-search" class="site-search" role="search" action="index.html">
       <label for="search-input">Пошук гри</label>
       <input type="search" id="search-input" name="q" placeholder="Наприклад, Sekiro">
       <button type="submit">Знайти</button>
     </form>
 
-    <nav id="main-nav" class="main-nav" aria-label="Головна навігація">
+    <nav id="main-nav" class="main-nav" aria-label="Основна навігація">
       <ul>
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#hobbies">Хобі</a></li>
-        <li><a href="#catalog">Каталог ігор</a></li>
-        <li><a href="#contacts">Контакти</a></li>
+        <li><a href="index.html" aria-current="page">Каталог</a></li>
+        <li><a href="about.html">Про проєкт</a></li>
       </ul>
     </nav>
 
@@ -32,6 +30,9 @@
   </header>
 
   <main id="main-content">
+    <h1>Ігротека Євгенія</h1>
+    <p>Студент, який пише код удень і грає у шутери та соулслайки ввечері. Тут зібрано ігри, у які я граю або хочу пройти.</p>
+
     <article id="about" class="about">
       <h2>Про мене</h2>
       <p>Мене звати Євгеній Река, я студент групи ІН-42/2 факультету електроніки та інформаційних технологій Сумського державного університету, спеціальність «Інформатика». Цікавлюся веброзробкою та Java, а у вільний час граю у відеоігри.</p>
@@ -107,7 +108,7 @@
               <data class="game-card-genre" value="soulslike">Соулслайк</data> ·
               <data class="game-card-status" value="true">Пройдено</data>
             </p>
-            <h3 id="game-elden-ring-title">Elden Ring</h3>
+            <h3 id="game-elden-ring-title"><a href="details.html">Elden Ring</a></h3>
             <p class="game-card-description">Відкритий світ від FromSoftware за участі Джорджа Мартіна: Межигір'я, десятки необов'язкових босів і повна свобода в тому, куди йти далі.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -132,7 +133,7 @@
               <data class="game-card-genre" value="soulslike">Соулслайк</data> ·
               <data class="game-card-status" value="true">Пройдено</data>
             </p>
-            <h3 id="game-sekiro-title">Sekiro: Shadows Die Twice</h3>
+            <h3 id="game-sekiro-title"><a href="details.html">Sekiro: Shadows Die Twice</a></h3>
             <p class="game-card-description">Японія епохи Сенґоку, однорукий шинобі та бойова система, побудована на парируванні: тут не можна сховатися за щитом — лише відбивати удари в ритм.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -157,7 +158,7 @@
               <data class="game-card-genre" value="action-adventure">Екшн-пригоди</data> ·
               <data class="game-card-status" value="true">Пройдено</data>
             </p>
-            <h3 id="game-ghost-of-tsushima-title">Ghost of Tsushima</h3>
+            <h3 id="game-ghost-of-tsushima-title"><a href="details.html">Ghost of Tsushima</a></h3>
             <p class="game-card-description">Самурай Дзін Сакай захищає острів Цусіма від монгольського вторгнення й обирає між кодексом честі та шляхом примари.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -182,7 +183,7 @@
               <data class="game-card-genre" value="shooter">Шутер</data> ·
               <data class="game-card-status" value="false">Не пройдено</data>
             </p>
-            <h3 id="game-cs2-title">Counter-Strike 2</h3>
+            <h3 id="game-cs2-title"><a href="details.html">Counter-Strike 2</a></h3>
             <p class="game-card-description">Командний тактичний шутер на рушії Source 2: дві команди, закладання бомби, економіка раундів і нескінченне відточування стрільби.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -207,7 +208,7 @@
               <data class="game-card-genre" value="shooter">Шутер</data> ·
               <data class="game-card-status" value="false">Не пройдено</data>
             </p>
-            <h3 id="game-pubg-title">PUBG: Battlegrounds</h3>
+            <h3 id="game-pubg-title"><a href="details.html">PUBG: Battlegrounds</a></h3>
             <p class="game-card-description">Королівська битва на сто гравців: висадка з літака, пошук спорядження, зона, що звужується, і лише один переможець.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -232,7 +233,7 @@
               <data class="game-card-genre" value="sports">Спорт</data> ·
               <data class="game-card-status" value="false">Не пройдено</data>
             </p>
-            <h3 id="game-nba-2k27-title">NBA 2K27</h3>
+            <h3 id="game-nba-2k27-title"><a href="details.html">NBA 2K27</a></h3>
             <p class="game-card-description">Баскетбольний симулятор із режимами MyCAREER, MyTEAM і MyNBA та спільним Містом для гравців НБА й ВНБА.</p>
             <dl class="game-card-details">
               <dt>Мій час у грі</dt>
@@ -268,7 +269,7 @@
     <address>
       Пошта: <a href="mailto:eugeniyreka@gmail.com">eugeniyreka@gmail.com</a>
     </address>
-    <p>&copy; <time datetime="2026">2026</time> Євгеній Река. Лабораторна робота № 2, варіант 7.</p>
+    <p>&copy; <time datetime="2026">2026</time> Євгеній Река. Лабораторна робота № 3, варіант 7.</p>
   </footer>
 
   <dialog id="login-dialog" class="login-dialog" aria-labelledby="login-dialog-title">
