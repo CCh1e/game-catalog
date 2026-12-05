@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Counter-Strike 2 у каталозі Ігротеки: опис гри, характеристики, мій час у грі та системні вимоги для ПК.">
+  <meta name="author" content="Євгеній Река">
+  <title>Counter-Strike 2 — Ігротека Євгенія</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+<body>
+  <header id="site-header" class="site-header">
+    <p class="site-logo"><a href="index.html">Ігротека Євгенія</a></p>
+
+    <form id="site-search" class="site-search" role="search" action="index.html">
+      <label for="search-input">Пошук гри</label>
+      <input type="search" id="search-input" name="q" placeholder="Наприклад, Sekiro">
+      <button type="submit">Знайти</button>
+    </form>
+
+    <nav id="main-nav" class="main-nav" aria-label="Основна навігація">
+      <ul>
+        <li><a href="index.html">Каталог</a></li>
+        <li><a href="about.html">Про проєкт</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" id="login-button" class="login-button" aria-haspopup="dialog" aria-controls="login-dialog">Увійти</button>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Хлібні крихти">
+    <ol>
+      <li><a href="index.html">Каталог</a></li>
+      <li><a href="index.html?genre=shooter#catalog">Шутери</a></li>
+      <li aria-current="page">Counter-Strike 2</li>
+    </ol>
+  </nav>
+
+  <main id="main-content">
+    <article id="game" class="game-details" aria-labelledby="game-title">
+      <h1 id="game-title">Counter-Strike 2</h1>
+
+      <nav class="page-toc" aria-label="На цій сторінці">
+        <h2 id="toc-title">На цій сторінці</h2>
+        <ul>
+          <li><a href="#description">Опис гри</a></li>
+          <li><a href="#characteristics">Характеристики</a></li>
+          <li><a href="#requirements">Системні вимоги</a></li>
+        </ul>
+      </nav>
+
+      <figure class="game-cover">
+        <picture>
+          <source type="image/avif" srcset="images/cs2-cover.avif">
+          <source type="image/webp" srcset="images/cs2-cover.webp">
+          <img src="images/cs2-cover.jpg"
+               alt="Обкладинка: спецпризначенці й терористи з автоматами на тлі логотипа CS2"
+               width="600" height="900"
+               fetchpriority="high">
+        </picture>
+        <figcaption>Офіційна обкладинка Counter-Strike 2 зі сторінки гри в Steam.</figcaption>
+      </figure>
+
+      <section id="description" aria-labelledby="description-title">
+        <h2 id="description-title">Опис гри</h2>
+        <p><strong>Counter-Strike 2</strong> — командний тактичний шутер від Valve, що вийшов на зміну <abbr title="Counter-Strike: Global Offensive">CS:GO</abbr> і отримав рушій Source 2. Дві команди по п'ять гравців — спецпризначенці (<abbr title="Counter-Terrorists">CT</abbr>) і терористи (<abbr title="Terrorists">T</abbr>) — грають матч до тринадцяти перемог у раундах: терористи закладають бомбу, спецпризначенці її знешкоджують.</p>
+        <p>Перемогу вирішують не лише влучність, а й <em>економіка</em>: гроші за раунд витрачаються на зброю, броню та гранати, і команда вирішує, коли робити повну закупівлю, а коли зберегти гроші. Головна новинка другої частини — <mark>димові гранати, що реагують на вибухи й постріли</mark>, і «субтикова» система, яка враховує момент пострілу точніше, ніж серверні тики.</p>
+        <p>Я граю здебільшого на платформі FACEIT разом із друзями. Для мене <q>ще одна катка</q> — це завжди щонайменше три.</p>
+      </section>
+
+      <section id="characteristics" aria-labelledby="characteristics-title">
+        <h2 id="characteristics-title">Характеристики</h2>
+        <dl class="game-characteristics">
+          <div>
+            <dt>Жанр</dt>
+            <dd><data value="shooter">Шутер</data></dd>
+          </div>
+          <div>
+            <dt>Розробник і видавець</dt>
+            <dd>Valve</dd>
+          </div>
+          <div>
+            <dt>Дата виходу</dt>
+            <dd><time datetime="2023-09-27">27 вересня 2023</time></dd>
+          </div>
+          <div>
+            <dt>Мій час у грі</dt>
+            <dd><data value="4000">≈ 4000 год</data></dd>
+          </div>
+          <div>
+            <dt>Статус</dt>
+            <dd><data value="false">Не пройдено</data> — у змагальному шутері немає фіналу</dd>
+          </div>
+          <div>
+            <dt>Платформи</dt>
+            <dd>PC (Windows, Linux)</dd>
+          </div>
+          <div>
+            <dt>Модель розповсюдження</dt>
+            <dd>Безкоштовна, з платним статусом Prime</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="requirements" aria-labelledby="requirements-title">
+        <h2 id="requirements-title">Системні вимоги</h2>
+        <p>Мінімальні вимоги взято зі сторінки гри в Steam. Valve не публікує рекомендованих, тому в другому стовпці — конфігурація, на якій гра стабільно тримає понад <data value="144">144</data> кадри на секунду (з мого досвіду).</p>
+        <table>
+          <caption>Системні вимоги Counter-Strike 2 для ПК</caption>
+          <thead>
+            <tr>
+              <th scope="col">Параметр</th>
+              <th scope="col">Мінімальні</th>
+              <th scope="col">Рекомендовані</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Операційна система</th>
+              <td>Windows 10</td>
+              <td>Windows 11</td>
+            </tr>
+            <tr>
+              <th scope="row">Процесор</th>
+              <td>4 потоки, Intel Core i5-750 або краще</td>
+              <td>6 ядер, AMD Ryzen 5 7640HS або краще</td>
+            </tr>
+            <tr>
+              <th scope="row">Оперативна пам'ять</th>
+              <td><data value="8">8 ГБ</data></td>
+              <td><data value="16">16 ГБ</data>, двоканальний режим</td>
+            </tr>
+            <tr>
+              <th scope="row">Відеокарта</th>
+              <td>1 ГБ пам'яті, DirectX 11, Shader Model 5.0</td>
+              <td>NVIDIA GeForce RTX 4050 (6 ГБ) або краще</td>
+            </tr>
+            <tr>
+              <th scope="row">Місце на диску</th>
+              <td><data value="85">85 ГБ</data></td>
+              <td><data value="85">85 ГБ</data> на SSD</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <p><a href="index.html#game-cs2">Повернутися до каталогу</a></p>
+    </article>
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <address>
+      Пошта: <a href="mailto:eugeniyreka@gmail.com">eugeniyreka@gmail.com</a>
+    </address>
+    <p>&copy; <time datetime="2026">2026</time> Євгеній Река. Лабораторна робота № 3, варіант 7.</p>
+  </footer>
+
+  <dialog id="login-dialog" class="login-dialog" aria-labelledby="login-dialog-title">
+    <h2 id="login-dialog-title">Вхід</h2>
+    <p>Форма входу та реєстрації з'явиться в наступних лабораторних роботах.</p>
+  </dialog>
+</body>
+</html>
