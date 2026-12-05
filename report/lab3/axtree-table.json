@@ -1,0 +1,242 @@
+[
+  {
+    "depth": 0,
+    "role": "table",
+    "name": "Системні вимоги Counter-Strike 2 для ПК"
+  },
+  {
+    "depth": 1,
+    "role": "caption",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "StaticText",
+    "name": "Системні вимоги Counter-Strike 2 для ПК"
+  },
+  {
+    "depth": 1,
+    "role": "rowgroup",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 3,
+    "role": "columnheader",
+    "name": "Параметр"
+  },
+  {
+    "depth": 4,
+    "role": "StaticText",
+    "name": "Параметр"
+  },
+  {
+    "depth": 3,
+    "role": "columnheader",
+    "name": "Мінімальні"
+  },
+  {
+    "depth": 4,
+    "role": "StaticText",
+    "name": "Мінімальні"
+  },
+  {
+    "depth": 3,
+    "role": "columnheader",
+    "name": "Рекомендовані"
+  },
+  {
+    "depth": 4,
+    "role": "StaticText",
+    "name": "Рекомендовані"
+  },
+  {
+    "depth": 1,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "rowheader",
+    "name": "Операційна система"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Операційна система"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "Windows 10"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Windows 10"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "Windows 11"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Windows 11"
+  },
+  {
+    "depth": 1,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "rowheader",
+    "name": "Процесор"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Процесор"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "4 потоки, Intel Core i5-750 або краще"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "4 потоки, Intel Core i5-750 або краще"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "6 ядер, AMD Ryzen 5 7640HS або краще"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "6 ядер, AMD Ryzen 5 7640HS або краще"
+  },
+  {
+    "depth": 1,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "rowheader",
+    "name": "Оперативна пам'ять"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Оперативна пам'ять"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "8 ГБ"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "8 ГБ"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "16 ГБ, двоканальний режим"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "16 ГБ"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": ", двоканальний режим"
+  },
+  {
+    "depth": 1,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "rowheader",
+    "name": "Відеокарта"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Відеокарта"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "1 ГБ пам'яті, DirectX 11, Shader Model 5.0"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "1 ГБ пам'яті, DirectX 11, Shader Model 5.0"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "NVIDIA GeForce RTX 4050 (6 ГБ) або краще"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "NVIDIA GeForce RTX 4050 (6 ГБ) або краще"
+  },
+  {
+    "depth": 1,
+    "role": "row",
+    "name": ""
+  },
+  {
+    "depth": 2,
+    "role": "rowheader",
+    "name": "Місце на диску"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "Місце на диску"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "85 ГБ"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "85 ГБ"
+  },
+  {
+    "depth": 2,
+    "role": "cell",
+    "name": "85 ГБ на SSD"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": "85 ГБ"
+  },
+  {
+    "depth": 3,
+    "role": "StaticText",
+    "name": " на SSD"
+  }
+]
